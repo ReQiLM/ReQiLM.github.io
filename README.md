@@ -1,8 +1,6 @@
 # HexRank
 
-海克斯大乱斗助手
-
-在线版：https://reqilm.github.io/
+[HexRank 官网](https://reqilm.github.io/) 提供英雄胜率查询和 Windows 客户端下载。
 
 ## 功能
 
@@ -11,11 +9,12 @@
 - 出装与技能加点
 - 分段数据（娱乐/中分/前5%）
 
-## 下载
+## 下载 2.2.22
 
-- [官网下载](https://reqilm.github.io/#download)
-- [GitHub 最新发布](https://github.com/ReQiLM/HexRank/releases/latest)
-- [123 网盘历史版本（提取码 1234）](https://1852178104.share.123pan.cn/123pan/gQCIvd-CaJ2d?pwd=1234)
+支持 Windows 10 和 Windows 11。
+
+- [安装版](https://github.com/ReQiLM/HexRank/releases/download/2.2.22/HexRank-Setup-2.2.22.exe)
+- [便携版](https://github.com/ReQiLM/HexRank/releases/download/2.2.22/HexRank-Portable-2.2.22.zip)
 
 ## 使用
 
@@ -25,4 +24,6 @@
 
 ## 数据
 
-数据来自公开数据仓库，每周更新，无需 API。
+网页从本站加载英雄头像和统计资料。客户端内置基础数据，离线时可继续使用。
+
+网站统计资料署名为 czgreat / aramhex-data，许可为 CC BY-NC 4.0。英雄图标及游戏素材的权利归各自权利人所有。
