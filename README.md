@@ -13,9 +13,9 @@
 
 ## 下载
 
-- [安装版](https://github.com/ReQiLM/ReQiLM.github.io/releases/download/2.1.6/HexRank-Setup-2.1.6.exe)
-- [便携版](https://github.com/ReQiLM/ReQiLM.github.io/releases/download/2.1.6/HexRank-Portable-2.1.6.zip)
-- [123 网盘（国内直连，提取码 1234）](https://1852178104.share.123pan.cn/123pan/gQCIvd-CaJ2d?pwd=1234)
+- [官网下载](https://reqilm.github.io/#download)
+- [GitHub 最新发布](https://github.com/ReQiLM/HexRank/releases/latest)
+- [123 网盘历史版本（提取码 1234）](https://1852178104.share.123pan.cn/123pan/gQCIvd-CaJ2d?pwd=1234)
 
 ## 使用
 
